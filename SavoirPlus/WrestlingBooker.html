@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WrestlingBooker | Portfolio Ugo Radiguet</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;500;600;700&family=Megrim&display=swap" rel="stylesheet">
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'vert-cardin': '#363537',
+                        'vert-cardin-light': '#444347',
+                        'sarcelle': '#DCED31',
+                        'sarcelle-dark': '#0CCE6B',
+                    },
+                    fontFamily: { sans: ['Josefin Sans', 'sans-serif'] },
+                }
+            }
+        }
+    </script>
+    
+    <link rel="icon" type="image/png" href="../Asset/img/logo-removebg-preview.png">
+    
+    <style>
+        body { background-color: #363537; color: #e5e7eb; overflow-x: hidden; }
+        ::-webkit-scrollbar { width: 10px; }
+        ::-webkit-scrollbar-track { background: #363537; }
+        ::-webkit-scrollbar-thumb { background: #444347; border-radius: 5px; }
+        ::-webkit-scrollbar-thumb:hover { background: #DCED31; }
+        .blob { position: fixed; filter: blur(80px); z-index: -1; opacity: 0.4; animation: float 10s infinite alternate; }
+        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-20px); } }
+        .glow-box:hover { box-shadow: 0 0 25px rgba(220, 237, 49, 0.15); border-color: #DCED31; }
+    </style>
+    <link rel="stylesheet" href="../Asset/style/project-2026.css">
+</head>
+<body class="antialiased relative font-sans">
+
+    <div class="blob bg-sarcelle w-96 h-96 rounded-full top-0 left-0 -translate-x-1/2 -translate-y-1/2"></div>
+    <div class="blob bg-purple-900 w-80 h-80 rounded-full bottom-0 right-0 translate-x-1/3 translate-y-1/3"></div>
+
+    <nav class="fixed w-full z-50 top-0 bg-vert-cardin/90 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 cursor-pointer group">
+                    <a href="../index.html" class="flex items-center">
+                        <img src="../Asset/img/logo-removebg-preview.png" alt="Logo" class="w-10 h-10 group-hover:scale-110 transition-transform">
+                    </a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="../index.html" class="hover:text-sarcelle px-3 py-2 text-sm font-medium transition-colors uppercase tracking-widest">Accueil</a>
+                        <a href="../index.html#projets" class="hover:text-sarcelle px-3 py-2 text-sm font-medium transition-colors uppercase tracking-widest">Réalisations</a>
+                        <a href="../index.html#parcours" class="hover:text-sarcelle px-3 py-2 text-sm font-medium transition-colors uppercase tracking-widest">Expérience</a>
+                        <a href="../index.html#apropos" class="hover:text-sarcelle px-3 py-2 text-sm font-medium transition-colors uppercase tracking-widest">À propos</a>
+                        <a href="../index.html#contact" class="px-4 py-2 border border-sarcelle text-sarcelle text-sm font-medium hover:bg-sarcelle hover:text-vert-cardin transition-all duration-300 uppercase tracking-widest">Contact</a>
+                    </div>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-white focus:outline-none">
+                        <i data-lucide="menu" class="w-8 h-8"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="md:hidden hidden bg-vert-cardin border-b border-white/10 absolute w-full">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="../index.html" class="text-gray-300 hover:text-sarcelle block px-3 py-2 text-base font-medium">Accueil</a>
+                <a href="../index.html#projets" class="text-gray-300 hover:text-sarcelle block px-3 py-2 text-base font-medium">Réalisations</a>
+                <a href="../index.html#parcours" class="text-gray-300 hover:text-sarcelle block px-3 py-2 text-base font-medium">Expérience</a>
+                <a href="../index.html#apropos" class="text-gray-300 hover:text-sarcelle block px-3 py-2 text-base font-medium">À propos</a>
+                <a href="../index.html#contact" class="text-sarcelle font-bold block px-3 py-2 text-base">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-32 pb-16 px-4">
+        <div class="max-w-7xl mx-auto">
+            <a href="../index.html#projets" class="inline-flex items-center gap-2 text-sarcelle hover:text-white transition-colors mb-8">
+                <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                Retour aux réalisations
+            </a>
+            <div class="flex items-center gap-4 mb-12">
+                <h1 class="text-3xl md:text-4xl font-bold text-white tracking-tight">
+                    <span class="text-sarcelle">Projet.</span> WrestlingBooker
+                </h1>
+                <div class="h-px bg-white/20 flex-grow max-w-xs hidden md:block"></div>
+            </div>
+            <div class="mb-8 flex flex-wrap gap-3">
+                <span class="bg-emerald-900/80 text-emerald-200 text-xs font-bold px-3 py-1.5 uppercase tracking-wider border border-emerald-700/50">Personnel</span>
+                <span class="bg-vert-cardin-light text-gray-300 text-xs font-bold px-3 py-1.5 uppercase tracking-wider border border-white/10">Jeu</span>
+                <span class="bg-vert-cardin-light text-gray-300 text-xs font-bold px-3 py-1.5 uppercase tracking-wider border border-white/10">2026</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+                <div class="bg-vert-cardin-light border border-white/5 p-6 hover:border-sarcelle/50 transition-all glow-box">
+                    <div class="w-12 h-12 bg-vert-cardin border border-orange-500/30 flex items-center justify-center mb-4">
+                        <i data-lucide="gamepad-2" class="text-orange-500 w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Le projet</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">WrestlingBooker met le joueur dans la peau d’un booker de catch. Il compose ses cartes de shows, choisit qui affronte qui et construit les rivalités qui font vivre sa fédération semaine après semaine.</p>
+                </div>
+                <div class="bg-vert-cardin-light border border-white/5 p-6 hover:border-sarcelle/50 transition-all glow-box">
+                    <div class="w-12 h-12 bg-vert-cardin border border-blue-500/30 flex items-center justify-center mb-4">
+                        <i data-lucide="code-2" class="text-blue-500 w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Genre</h3>
+                    <ul class="text-gray-400 text-sm space-y-1">
+                        <li class="flex items-start gap-2"><span class="text-sarcelle">▹</span> Simulation de gestion</li>
+                        <li class="flex items-start gap-2"><span class="text-sarcelle">▹</span> Catch</li>
+                        <li class="flex items-start gap-2"><span class="text-sarcelle">▹</span> Narration</li>
+                    </ul>
+                </div>
+                <div class="bg-vert-cardin-light border border-white/5 p-6 hover:border-sarcelle/50 transition-all glow-box">
+                    <div class="w-12 h-12 bg-vert-cardin border border-sarcelle/30 flex items-center justify-center mb-4">
+                        <i data-lucide="cpu" class="text-sarcelle w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Points clés</h3>
+                    <ul class="text-gray-400 text-sm space-y-1">
+                        <li class="flex items-start gap-2"><span class="text-sarcelle">▹</span> Gestion du roster</li>
+                        <li class="flex items-start gap-2"><span class="text-sarcelle">▹</span> Création des cartes de shows</li>
+                        <li class="flex items-start gap-2"><span class="text-sarcelle">▹</span> Rivalités et storylines</li>
+                        <li class="flex items-start gap-2"><span class="text-sarcelle">▹</span> Suivi des résultats</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="bg-vert-cardin-light border border-white/5 p-6 md:p-8">
+                <div class="max-w-4xl mx-auto">
+                    <img src="../Asset/img/projets/WrestlingBooker.svg" alt="Visuel du projet WrestlingBooker" class="w-full border border-white/10">
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="bg-vert-cardin-light/30 border-t border-white/5 py-8 text-center">
+        <p class="text-gray-500 text-sm">&copy; 2026 Ugo Radiguet. Designé & Codé avec passion.</p>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+    </script>
+</body>
+</html>
